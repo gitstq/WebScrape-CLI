@@ -1,0 +1,49 @@
+{
+  "name": "webscrape-cli",
+  "version": "1.0.0",
+  "description": "🕷️ WebScrape-CLI - Lightweight Terminal Web Data Extraction Engine | 轻量级终端网页数据提取引擎",
+  "author": "gitstq",
+  "author_email": "gitstq@github.com",
+  "license": "MIT",
+  "keywords": [
+    "web-scraping",
+    "web-extraction",
+    "cli",
+    "data-mining",
+    "python",
+    "terminal",
+    "tui",
+    "crawler",
+    "spider"
+  ],
+  "classifiers": [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities"
+  ],
+  "requires-python": ">=3.8",
+  "dependencies": [],
+  "optional-dependencies": {},
+  "entry-points": {
+    "console-scripts": [
+      "webscrape=webscrape_cli.cli:main"
+    ]
+  },
+  "urls": {
+    "Homepage": "https://github.com/gitstq/WebScrape-CLI",
+    "Repository": "https://github.com/gitstq/WebScrape-CLI",
+    "Issues": "https://github.com/gitstq/WebScrape-CLI/issues",
+    "Documentation": "https://github.com/gitstq/WebScrape-CLI#readme"
+  }
+}
